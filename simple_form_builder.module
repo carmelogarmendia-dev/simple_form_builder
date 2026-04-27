@@ -1,0 +1,29 @@
+<?php
+
+/**
+ * @file
+ * Funciones principales del módulo Simple Form Builder.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_mail().
+ */
+function simple_form_builder_mail($key, &$message, $params) {
+  switch ($key) {
+    case 'contact_form':
+      $message['subject'] = $params['subject'];
+      $message['body'][] = $params['message'];
+      break;
+  }
+}
+
+/**
+ * Implements hook_help().
+ */
+function simple_form_builder_help($route_name, \Drupal\Core\Routing\RouteMatchInterface $route_match) {
+  if ($route_name === 'help.page.simple_form_builder') {
+    return '<p>' . t('Simple Form Builder te permite crear formularios sencillos sin necesidad de Webform.') . '</p>';
+  }
+}

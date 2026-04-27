@@ -1,0 +1,48 @@
+# Esquema de configuración del módulo.
+simple_form_builder.settings:
+  type: config_object
+  label: 'Configuración de Simple Form Builder'
+  mapping:
+    fields:
+      type: sequence
+      label: 'Campos del formulario'
+      sequence:
+        type: mapping
+        mapping:
+          name:
+            type: string
+            label: 'Nombre máquina'
+          label:
+            type: string
+            label: 'Etiqueta visible'
+          type:
+            type: string
+            label: 'Tipo de campo (text, email, number, textarea, select)'
+          required:
+            type: boolean
+            label: 'Obligatorio'
+          weight:
+            type: integer
+            label: 'Peso'
+          settings:
+            type: mapping
+            label: 'Configuración específica'
+            mapping:
+              maxlength:
+                type: integer
+                label: 'Longitud máxima'
+              placeholder:
+                type: string
+                label: 'Placeholder'
+              rows:
+                type: integer
+                label: 'Filas'
+              min:
+                type: integer
+                label: 'Mínimo'
+              max:
+                type: integer
+                label: 'Máximo'
+              options:
+                type: string
+                label: 'Opciones'

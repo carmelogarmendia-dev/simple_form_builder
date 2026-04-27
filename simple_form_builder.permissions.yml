@@ -1,0 +1,9 @@
+'administer simple form builder':
+  title: 'Administrar Simple Form Builder'
+  description: 'Permite configurar los campos del formulario'
+  restrict access: true
+
+'view form submissions':
+  title: 'Ver envíos del formulario'
+  description: 'Permite ver los datos enviados por los usuarios'
+  restrict access: true

@@ -1,0 +1,7 @@
+name: 'Simple Form Builder'
+type: module
+description: 'Crea formularios sencillos sin la complejidad de Webform. Ideal para contactos, encuestas básicas y registro simple.'
+package: 'Custom'
+core_version_requirement: ^10 || ^11
+dependencies:
+  - drupal:config

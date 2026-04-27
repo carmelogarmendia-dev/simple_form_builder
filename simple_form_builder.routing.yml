@@ -1,0 +1,31 @@
+simple_form_builder.admin_fields:
+  path: '/admin/structure/simple-form-builder/fields'
+  defaults:
+    _form: '\Drupal\simple_form_builder\Form\AdminFieldsForm'
+    _title: 'Simple Form Builder - Gestionar campos'
+  requirements:
+    _permission: 'administer simple form builder'
+
+simple_form_builder.field_config:
+  path: '/admin/structure/simple-form-builder/fields/{field_name}/configure'
+  defaults:
+    _form: '\Drupal\simple_form_builder\Form\FieldConfigForm'
+    _title: 'Configurar campo'
+  requirements:
+    _permission: 'administer simple form builder'
+
+simple_form_builder.field_delete:
+  path: '/admin/structure/simple-form-builder/fields/{field_name}/delete'
+  defaults:
+    _form: '\Drupal\simple_form_builder\Form\FieldDeleteForm'
+    _title: 'Eliminar campo'
+  requirements:
+    _permission: 'administer simple form builder'
+
+simple_form_builder.public_form:
+  path: '/contactar'
+  defaults:
+    _form: '\Drupal\simple_form_builder\Form\PublicForm'
+    _title: 'Formulario de contacto'
+  requirements:
+    _permission: 'access content'

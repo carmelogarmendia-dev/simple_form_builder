@@ -1,0 +1,6 @@
+simple_form_builder.admin_fields:
+  title: 'Simple Form Builder'
+  description: 'Configurar los campos del formulario'
+  parent: system.admin_structure
+  route_name: simple_form_builder.admin_fields
+  weight: 10
